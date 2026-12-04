@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e284-cross-panel-audit-2026-11-25",
+  "seal": "OMEGA-000000238",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T14:46:19Z",
+  "sealed_merkle_root": "7a09e3c74d96ef8747b9567cb58f2d629c42808ff09eccefb676993008f3021f",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]

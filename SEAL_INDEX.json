@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e284-cross-panel-audit-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e284-cross-panel-audit-2026-11-25/",
+   "decision_id": "fd_6724b4d195144dde90229157",
+   "ip_flagged": 0,
+   "merkle_root": "7a09e3c74d96ef8747b9567cb58f2d629c42808ff09eccefb676993008f3021f",
+   "seal_label": "OMEGA-000000238",
+   "seal_number": 238,
+   "sealed_at": "2026-11-25T14:46:19Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e284_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e284.verify.v1\", \"checks\": 22, \"passed\": 22, \"failed\": [], \"audited_false\": 0, \"all_false\": 15, \"verdict\": \"NOT_SUPPORTED\", \"external_review\""
+  }
+ }
+}
