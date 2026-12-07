@@ -1,0 +1,30 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 1,
+  "PASS": 1,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 1,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "e284-cross-panel-audit-2026-11-25",
+   "seal": "OMEGA-000000238",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_e284_offline.py",
+   "tail": "{\"schema\": \"cain42.e284.verify.v1\", \"checks\": 22, \"passed\": 22, \"failed\": [], \"audited_false\": 0, \"all_false\": 15, \"verdict\": \"NOT_SUPPORTED\", \"external_review\": \"NOT_OBTAINED\"}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  }
+ ]
+}
